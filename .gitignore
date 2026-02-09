@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.venv/
+
+# Local editor/app metadata
+.DS_Store
+.claude/
+
+# Input data and generated outputs
+data/
+energy_dashboard*.html
+energy_analysis_all_data.md
+test_plot.html
+
+# Misc
+*.log
